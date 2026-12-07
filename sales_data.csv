@@ -1,0 +1,13 @@
+OrderID,Product,Category,Quantity,UnitPrice,Revenue,Region
+101,Laptop,Electronics,2.0,500,1000.0,North
+102,Phone,Electronics,3.0,300,900.0,South
+103,Chair,Furniture,4.0,75,300.0,East
+104,Desk,Furniture,2.0,150,300.0,West
+105,Laptop,Electronics,1.0,500,500.0,North
+106,Phone,Electronics,,300,,South
+103,Chair,Furniture,4.0,75,300.0,East
+107,Table,Furniture,3.0,100,300.0,East
+108,Headphones,Electronics,5.0,40,200.0,West
+109,Keyboard,Electronics,2.0,50,100.0,North
+110,Mouse,Electronics,4.0,25,100.0,South
+111,Sofa,Furniture,1.0,600,600.0,West
